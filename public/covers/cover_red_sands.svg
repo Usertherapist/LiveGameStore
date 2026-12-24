@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="300" y1="0" x2="300" y2="520" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E131D"/>
+      <stop offset="45%" stop-color="#6B2D38"/>
+      <stop offset="82%" stop-color="#D9734E"/>
+      <stop offset="100%" stop-color="#F6B87A"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="300" cy="310" r="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF5D6"/>
+      <stop offset="55%" stop-color="#FAD089" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#D9734E" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="dune1" x1="0" y1="450" x2="600" y2="620" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#B84B39"/>
+      <stop offset="100%" stop-color="#7B2828"/>
+    </linearGradient>
+    <linearGradient id="dune2" x1="0" y1="540" x2="600" y2="800" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5C1D24"/>
+      <stop offset="100%" stop-color="#1D0B12"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#sky)"/>
+  <circle cx="300" cy="310" r="130" fill="url(#sun)"/>
+  <circle cx="300" cy="310" r="56" fill="#FFF3D1" opacity="0.92"/>
+  <!-- Monoliths -->
+  <polygon points="155,490 172,275 198,285 208,490" fill="#2A1219" opacity="0.82"/>
+  <polygon points="415,495 430,240 462,255 470,495" fill="#230E15" opacity="0.88"/>
+  <polygon points="278,470 294,340 312,340 324,470" fill="#3B1822" opacity="0.65"/>
+  <!-- Far Dunes -->
+  <path d="M0 470 Q150 420 310 475 T600 455 L600 800 L0 800 Z" fill="url(#dune1)"/>
+  <path d="M0 545 Q190 485 370 555 T600 520 L600 800 L0 800 Z" fill="#8C312D" opacity="0.85"/>
+  <!-- Foreground Dune -->
+  <path d="M0 610 Q210 545 405 620 T600 590 L600 800 L0 800 Z" fill="url(#dune2)"/>
+  <!-- Nomad Silhouette & Flowing Crimson Scarf -->
+  <path d="M286 588 L298 544 L310 588 Z" fill="#14070B"/>
+  <circle cx="298" cy="536" r="7" fill="#14070B"/>
+  <path d="M303 545 C332 542 365 554 405 538 C382 558 345 562 304 555 Z" fill="#E11D48"/>
+  <!-- Dust motes -->
+  <circle cx="120" cy="210" r="1.5" fill="#FFE7C2" opacity="0.6"/>
+  <circle cx="485" cy="175" r="2" fill="#FFE7C2" opacity="0.5"/>
+  <circle cx="225" cy="145" r="1.5" fill="#FFE7C2" opacity="0.5"/>
+  <circle cx="385" cy="120" r="1.5" fill="#FFE7C2" opacity="0.45"/>
+</svg>

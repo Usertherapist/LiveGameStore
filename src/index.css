@@ -1,0 +1,90 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light dark;
+    --app-font-scale: 1;
+  }
+
+  :root:has(> head > meta[name='color-scheme'][content='dark']) {
+    color-scheme: dark;
+  }
+
+  :root:has(> head > meta[name='color-scheme'][content='light']) {
+    color-scheme: light;
+  }
+
+  html {
+    font-family: 'Vazirmatn', ui-sans-serif, system-ui, -apple-system, sans-serif;
+    font-size: calc(16px * var(--app-font-scale));
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  html[data-font-size='small'] {
+    --app-font-scale: 0.92;
+  }
+
+  html[data-font-size='medium'] {
+    --app-font-scale: 1;
+  }
+
+  html[data-font-size='large'] {
+    --app-font-scale: 1.09;
+  }
+}
+
+/* Native horizontal scroll-snap track (Modern Web Guidance) */
+.carousel-track {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  overscroll-behavior-x: contain;
+  touch-action: manipulation;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.carousel-track::-webkit-scrollbar {
+  display: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .carousel-track {
+    scroll-behavior: smooth;
+  }
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Subtle tactile press feedback on cards */
+.game-card-press {
+  transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 220ms ease;
+}
+
+@media (hover: hover) {
+  .game-card-press:hover {
+    transform: translateY(-3px);
+  }
+}
+
+.game-card-press:active {
+  transform: scale(0.975);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .game-card-press,
+  .game-card-press:hover,
+  .game-card-press:active {
+    transform: none;
+    transition: none;
+  }
+}

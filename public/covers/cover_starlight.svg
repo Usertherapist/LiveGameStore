@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" fill="none">
+  <defs>
+    <linearGradient id="spaceBg" x1="300" y1="0" x2="300" y2="800" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050814"/>
+      <stop offset="55%" stop-color="#0F1B33"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <radialGradient id="planet" cx="260" cy="300" r="160" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#60A5FA"/>
+      <stop offset="50%" stop-color="#1D4ED8"/>
+      <stop offset="100%" stop-color="#0A1024"/>
+    </radialGradient>
+    <linearGradient id="ring" x1="90" y1="360" x2="520" y2="250" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC" stop-opacity="0.1"/>
+      <stop offset="50%" stop-color="#93C5FD" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#F8FAFC" stop-opacity="0.08"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#spaceBg)"/>
+  <!-- Starfield -->
+  <circle cx="85" cy="95" r="2" fill="#FFFFFF" opacity="0.8"/>
+  <circle cx="180" cy="65" r="1.3" fill="#CBD5E1" opacity="0.7"/>
+  <circle cx="480" cy="110" r="2.2" fill="#FFFFFF" opacity="0.85"/>
+  <circle cx="520" cy="210" r="1.5" fill="#93C5FD" opacity="0.7"/>
+  <circle cx="95" cy="240" r="1.5" fill="#FFFFFF" opacity="0.6"/>
+  <circle cx="430" cy="490" r="1.8" fill="#FFFFFF" opacity="0.5"/>
+  <circle cx="140" cy="520" r="1.5" fill="#93C5FD" opacity="0.5"/>
+  <!-- Planet & Orbital Ring -->
+  <circle cx="300" cy="315" r="128" fill="url(#planet)"/>
+  <ellipse cx="300" cy="315" rx="225" ry="44" transform="rotate(-14 300 315)" stroke="url(#ring)" stroke-width="10"/>
+  <!-- Orbital Citadel Silhouette -->
+  <polygon points="292,555 300,520 308,555 330,565 300,575 270,565" fill="#F8FAFC" opacity="0.9"/>
+  <line x1="300" y1="575" x2="300" y2="690" stroke="#60A5FA" stroke-width="2" stroke-dasharray="4 6" opacity="0.6"/>
+  <!-- Horizon Glow -->
+  <ellipse cx="300" cy="790" rx="340" ry="110" fill="#0B1324"/>
+  <ellipse cx="300" cy="790" rx="240" ry="60" fill="#3B82F6" opacity="0.18"/>
+</svg>

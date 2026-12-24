@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" fill="none">
+  <defs>
+    <linearGradient id="rainNight" x1="300" y1="0" x2="300" y2="800" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0C141C"/>
+      <stop offset="60%" stop-color="#192836"/>
+      <stop offset="100%" stop-color="#111A22"/>
+    </linearGradient>
+    <radialGradient id="lanternGlow" cx="300" cy="360" r="175" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDE68A" stop-opacity="0.95"/>
+      <stop offset="35%" stop-color="#F59E0B" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#rainNight)"/>
+  <!-- Rain streaks -->
+  <g stroke="#94A3B8" stroke-opacity="0.18" stroke-width="1.5">
+    <line x1="80" y1="40" x2="60" y2="180"/>
+    <line x1="160" y1="120" x2="140" y2="290"/>
+    <line x1="450" y1="60" x2="430" y2="210"/>
+    <line x1="530" y1="150" x2="510" y2="310"/>
+    <line x1="220" y1="470" x2="200" y2="610"/>
+    <line x1="390" y1="490" x2="370" y2="640"/>
+  </g>
+  <!-- Village eaves silhouettes -->
+  <path d="M0 190 L165 265 L0 265 Z" fill="#0A1016"/>
+  <path d="M600 175 L425 255 L600 255 Z" fill="#0A1016"/>
+  <rect x="0" y="265" width="95" height="535" fill="#0A1016"/>
+  <rect x="505" y="255" width="95" height="545" fill="#0A1016"/>
+  <!-- Lantern Glow -->
+  <circle cx="300" cy="360" r="175" fill="url(#lanternGlow)"/>
+  <!-- Hanging String -->
+  <line x1="300" y1="0" x2="300" y2="290" stroke="#334155" stroke-width="3"/>
+  <!-- Paper Lantern -->
+  <rect x="276" y="286" width="48" height="10" rx="3" fill="#1E293B"/>
+  <rect x="256" y="296" width="88" height="126" rx="40" fill="#FB923C"/>
+  <rect x="268" y="308" width="64" height="102" rx="30" fill="#FEF3C7" opacity="0.88"/>
+  <line x1="258" y1="335" x2="342" y2="335" stroke="#C2410C" stroke-width="2" opacity="0.45"/>
+  <line x1="256" y1="360" x2="344" y2="360" stroke="#C2410C" stroke-width="2" opacity="0.45"/>
+  <line x1="258" y1="385" x2="342" y2="385" stroke="#C2410C" stroke-width="2" opacity="0.45"/>
+  <rect x="278" y="422" width="44" height="9" rx="3" fill="#1E293B"/>
+  <line x1="300" y1="431" x2="300" y2="462" stroke="#E11D48" stroke-width="4" stroke-linecap="round"/>
+  <!-- Puddle reflection -->
+  <ellipse cx="300" cy="695" rx="95" ry="18" fill="#F59E0B" opacity="0.22"/>
+  <ellipse cx="300" cy="695" rx="48" ry="8" fill="#FEF3C7" opacity="0.32"/>
+</svg>

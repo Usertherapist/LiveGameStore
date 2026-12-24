@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" fill="none">
+  <defs>
+    <linearGradient id="nordSky" x1="300" y1="0" x2="300" y2="580" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0A121E"/>
+      <stop offset="50%" stop-color="#1A2C42"/>
+      <stop offset="100%" stop-color="#516B82"/>
+    </linearGradient>
+    <linearGradient id="aurora" x1="80" y1="90" x2="520" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#7DD3FC" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#E11D48" stop-opacity="0.18"/>
+    </linearGradient>
+    <linearGradient id="mtn1" x1="300" y1="300" x2="300" y2="800" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#090D16"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#nordSky)"/>
+  <!-- Aurora Ribbon -->
+  <path d="M-20 220 C140 120 260 280 420 150 C500 90 560 130 620 110 L620 210 C510 230 430 290 290 250 C160 210 80 280 -20 270 Z" fill="url(#aurora)"/>
+  <!-- Distant Peaks -->
+  <polygon points="-20,540 140,320 280,500 430,275 620,520 620,800 -20,800" fill="#23344A"/>
+  <!-- Snow Highlights -->
+  <polygon points="430,275 462,338 430,322 405,342" fill="#CBD5E1" opacity="0.5"/>
+  <polygon points="140,320 165,370 138,358 118,374" fill="#CBD5E1" opacity="0.4"/>
+  <!-- Foreground Ridge -->
+  <polygon points="-20,610 185,485 335,565 510,470 620,580 620,800 -20,800" fill="url(#mtn1)"/>
+  <!-- Runic Sword Planted in Snow -->
+  <rect x="295" y="455" width="10" height="175" rx="2" fill="#E2E8F0"/>
+  <rect x="298" y="455" width="4" height="175" fill="#94A3B8"/>
+  <rect x="266" y="492" width="68" height="10" rx="4" fill="#334155"/>
+  <circle cx="300" cy="497" r="4" fill="#E11D48"/>
+  <rect x="294" y="425" width="12" height="32" rx="3" fill="#475569"/>
+  <circle cx="300" cy="422" r="7" fill="#64748B"/>
+  <!-- Snowflakes -->
+  <circle cx="110" cy="170" r="2" fill="#F8FAFC" opacity="0.7"/>
+  <circle cx="240" cy="110" r="1.5" fill="#F8FAFC" opacity="0.5"/>
+  <circle cx="490" cy="195" r="2.2" fill="#F8FAFC" opacity="0.6"/>
+  <circle cx="360" cy="390" r="1.8" fill="#F8FAFC" opacity="0.5"/>
+  <circle cx="190" cy="640" r="2" fill="#F8FAFC" opacity="0.35"/>
+</svg>

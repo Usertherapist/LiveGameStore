@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta
+      name="description"
+      content="LiveGameStore — کتابخانه شخصی و ردیاب هوشمند بازی‌های ویدیویی با پشتیبانی کامل از فارسی و انیمیشن‌های نرم"
+    />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>LiveGameStore | کتابخانه و ردیاب بازی‌ها</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var raw = localStorage.getItem('livegamestore_v1');
+          var parsed = raw ? JSON.parse(raw) : null;
+          var theme = parsed && parsed.settings && parsed.settings.theme;
+          var lang = parsed && parsed.settings && parsed.settings.language;
+          var meta = document.querySelector('meta[name="color-scheme"]');
+          if (theme === 'dark') {
+            document.documentElement.classList.add('dark');
+            if (meta) meta.setAttribute('content', 'dark');
+          } else if (theme === 'light') {
+            document.documentElement.classList.remove('dark');
+            if (meta) meta.setAttribute('content', 'light');
+          } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+            document.documentElement.classList.add('dark');
+          }
+          if (lang === 'en') {
+            document.documentElement.lang = 'en';
+            document.documentElement.dir = 'ltr';
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-zinc-100 text-zinc-900 dark:bg-[#06090F] dark:text-zinc-100 antialiased selection:bg-rose-500/20 selection:text-rose-600 dark:selection:text-rose-400">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
