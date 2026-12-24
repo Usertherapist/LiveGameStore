@@ -70,7 +70,7 @@ export const GAMES_CATALOG: Game[] = [
       'ماجراجویی شاعرانه و آرام در دل تپه‌های شنی سرخ و ویرانه‌های سنگی فراموش‌شده. بدون دیالوگ اضافه، تنها با موسیقی، باد و معماری شگفت‌انگیز روایت می‌شود.',
     summaryEn:
       'A poetic, wordless pilgrimage across terracotta dunes and colossal stone monoliths—told purely through wind, sand physics, architecture, and an evocative soundtrack.',
-    cover: '/covers/cover_red_sands.svg',
+    cover: '/covers/cover_red_sands.png',
     platforms: ['PS5', 'PC', 'iOS'],
     criticScore: 93,
   },
@@ -86,7 +86,7 @@ export const GAMES_CATALOG: Game[] = [
       'نبردی سنگین و حماسی در کوهستان‌های یخ‌زده شمال. طراحی دوربین تک‌شات، ضربات پرقدرت و رابطه‌ای عمیق میان شخصیت‌ها تجربه‌ای سینمایی خلق کرده است.',
     summaryEn:
       'Heavy, visceral combat across frozen Nordic peaks. Seamless one-shot camera direction and deeply human storytelling elevate every clash.',
-    cover: '/covers/cover_northern_blade.svg',
+    cover: '/covers/cover_northern_blade.png',
     platforms: ['PS5', 'PC'],
     criticScore: 94,
   },
@@ -102,7 +102,7 @@ export const GAMES_CATALOG: Game[] = [
       'نقش‌آفرینی نوبتی در کهکشانی از ایستگاه‌های مداری و سیارات اقیانوسی. تیم خود را بسازید، روابط میان همراهان را شکل دهید و راز خاموشی ستارگان را کشف کنید.',
     summaryEn:
       'A turn-based sci-fi RPG spanning orbital citadels and oceanic worlds. Assemble your crew, forge deep bonds, and uncover why the constellations are fading.',
-    cover: '/covers/cover_starlight.svg',
+    cover: '/covers/cover_starlight.png',
     platforms: ['PC', 'PS5', 'Xbox Series X'],
     criticScore: 90,
   },
@@ -118,7 +118,7 @@ export const GAMES_CATALOG: Game[] = [
       'معماهای محیطی ظریف در کوچه‌های شبانه یک روستای قدیمی زیر باران بهاری. هر فانوس روشن‌شده قطعه‌ای از خاطرات گذشته را زنده می‌کند.',
     summaryEn:
       'Gentle environmental puzzles set in rain-kissed lantern alleys of an old mountain village. Every lit lantern awakens a forgotten memory.',
-    cover: '/covers/cover_paper_lantern.svg',
+    cover: '/covers/cover_paper_lantern.png',
     platforms: ['PC', 'Switch 2', 'Mac'],
     criticScore: 89,
   },
@@ -134,7 +134,7 @@ export const GAMES_CATALOG: Game[] = [
       'کاوش در اعماق اقیانوس ناشناخته با زیردریایی کوچک و نور پروژکتور. کشف موجودات زیست‌تاب و بقایای تمدن‌های غرق‌شده در سکوتی مرموز.',
     summaryEn:
       'Explore an uncharted oceanic trench armed only with a compact bathysphere and floodlights, uncovering bioluminescent life and sunken ruins.',
-    cover: '/covers/cover_silent_abyss.svg',
+    cover: '/covers/cover_silent_abyss.png',
     platforms: ['PC', 'PS5'],
     criticScore: 88,
   },
